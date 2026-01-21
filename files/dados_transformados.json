@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "nome": "André",
+    "categoria_livro_favorito": "Ficção",
+    "quantidade_leitura_categoria_favorita": 5,
+    "mensagens": [
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "André, 5 de 8 livros de Ficção lidos! Falta pouco para sua meta. Continue mergulhando na leitura!"
+      },
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "André, 5 de 7 livros lidos! Você está quase lá. Continue mergulhando nessas histórias!"
+      },
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "André, 5 de 7 ficções lidas! Falta pouco para a meta. Continue mergulhando na leitura!"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "José",
+    "categoria_livro_favorito": "Romance",
+    "quantidade_leitura_categoria_favorita": 9,
+    "mensagens": [
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "Incrível, José! 9 de 8 romances lidos. Você superou a meta e sua paixão literária nos inspira! 📚"
+      },
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "Parabéns, José! Você superou a meta: leu 9 de 7 livros de Romance. Que inspiração!"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Marinalva",
+    "categoria_livro_favorito": "Aventura",
+    "quantidade_leitura_categoria_favorita": 3,
+    "mensagens": [
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "Marinalva, 3 de 8 livros de Aventura concluídos! A jornada continua, siga lendo! 🚀📖"
+      },
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "Marinalva, 3 de 7 aventuras lidas! Mantenha o ritmo e desbrave os próximos livros. Continue!"
+      },
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "Marinalva, 3 de 7 aventuras concluídas! Continue explorando e vença esse desafio! 📚🚀"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Maurício",
+    "categoria_livro_favorito": "Ficção",
+    "quantidade_leitura_categoria_favorita": 10,
+    "mensagens": [
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "Uau, Maurício! Superou a meta: 10/8 livros de ficção. Você é um leitor voraz! Parabéns! 📚✨"
+      },
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "Maurício, 10 ficções lidas! Você superou a meta de 7. Parabéns pela superação! 📚"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Larissa",
+    "categoria_livro_favorito": "Aventura",
+    "quantidade_leitura_categoria_favorita": 7,
+    "mensagens": [
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "Larissa, falta só 1 aventura para sua meta! 7/8 lidos. Vamos terminar essa jornada? 📚"
+      },
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "Parabéns, Larissa! 7/7 aventuras concluídas. Meta batida! Qual será o próximo desafio?"
+      }
+    ]
+  }
+]
