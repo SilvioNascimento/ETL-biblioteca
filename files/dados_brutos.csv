@@ -1,0 +1,8 @@
+UserId,nomeUsuario,categoria_livro_favorito,quantidade_leitura_categoria_favorita
+1,André,Ficção,5
+2,José,Romance,9
+3,Marinalva,Aventura,3
+4,Maurício,Ficção,10
+5,Manué,,9
+6,,,
+7,Larissa,Aventura,7
