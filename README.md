@@ -4,7 +4,7 @@
 
 Este repositório é destinado ao cumprimento do desafio da DIO, desenvolvendo uma pipeline de ETL com Python e IA generativa.
 
-Foi utilizado um arquivo fictício de .csv que lista os usuários cadastrados em uma biblioteca, onde mostra o id de cada usuário, seu nome, categoria de livros em que mais gosta de ler e a quantidade de vezes em que leu os livros da categoria favorita.
+Foi utilizado um arquivo fictício de .csv, pois não tenho uma API disponível, que lista os usuários cadastrados em uma biblioteca, onde mostra o id de cada usuário, seu nome, categoria de livros em que mais gosta de ler e a quantidade de vezes em que leu os livros da categoria favorita.
 
 O intuito deste pipeline consiste na IA de gerar uma mensagem para cada usuário de acordo com a quantidade de vezes que leram o livro. Se essa quantidade for menor do que foi informado como constante, ela lança uma mensagem de apelo, pedindo para continuar lendo. Se for igual a quantidade na constante, o parabeniza e incentiva a continuar com este desempenho. E se a quantidade for maior, lançe uma mensagem de comemoração.
 
