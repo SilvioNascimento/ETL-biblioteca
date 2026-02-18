@@ -16,6 +16,10 @@
       {
         "icon": "../../icon/biblioteca-on-line.png",
         "description": "André, 5 de 7 ficções lidas! Falta pouco para a meta. Continue mergulhando na leitura!"
+      },
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "André, 5 de 8 livros de ficção lidos! Você está quase lá, continue mergulhando nessas histórias!"
       }
     ]
   },
@@ -32,6 +36,10 @@
       {
         "icon": "../../icon/biblioteca-on-line.png",
         "description": "Parabéns, José! Você superou a meta: leu 9 de 7 livros de Romance. Que inspiração!"
+      },
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "Meta superada, José! 9 de 8 romances lidos. Você foi além e viveu grandes histórias!"
       }
     ]
   },
@@ -52,6 +60,10 @@
       {
         "icon": "../../icon/biblioteca-on-line.png",
         "description": "Marinalva, 3 de 7 aventuras concluídas! Continue explorando e vença esse desafio! 📚🚀"
+      },
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "Marinalva, 3 de 8 livros lidos! A aventura não pode parar, continue explorando!"
       }
     ]
   },
@@ -68,6 +80,10 @@
       {
         "icon": "../../icon/biblioteca-on-line.png",
         "description": "Maurício, 10 ficções lidas! Você superou a meta de 7. Parabéns pela superação! 📚"
+      },
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "Maurício, 10/8 livros! Meta superada com sucesso. Você é um craque da ficção! 📚✨"
       }
     ]
   },
@@ -84,6 +100,10 @@
       {
         "icon": "../../icon/biblioteca-on-line.png",
         "description": "Parabéns, Larissa! 7/7 aventuras concluídas. Meta batida! Qual será o próximo desafio?"
+      },
+      {
+        "icon": "../../icon/biblioteca-on-line.png",
+        "description": "Falta só um, Larissa! 7 de 8 livros de Aventura lidos. Você está quase lá, continue!"
       }
     ]
   }
